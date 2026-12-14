@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+next-env.d.ts
+tsconfig.tsbuildinfo
+
+# Local environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Uploaded runtime files
+public/uploads/*
+uploads/*
+!uploads/.htaccess
+
+# OS / Editor
+.DS_Store
+Thumbs.db
